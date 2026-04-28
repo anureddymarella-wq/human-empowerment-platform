@@ -1,0 +1,6 @@
+{
+  "name": "vite.config",
+  "version": "1.0.0",
+  "description": "Vite configuration for React project",
+  "type": "module"
+}
